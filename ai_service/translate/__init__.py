@@ -1,0 +1,1 @@
+"""Dịch nháp theo lô."""
