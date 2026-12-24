@@ -1,0 +1,42 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Local project files
+/data/
+/private/
+/uploads/
+/exports/
+/.cache/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+
+# Review model and release files before sharing
+/artifacts/*
+!/artifacts/.gitkeep
+/release/*
+!/release/.gitkeep
+
+# Editors and OS
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
